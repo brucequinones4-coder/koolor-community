@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Koolor</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Koolor Community</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+
+<header>
+
+<h1 class="logo">KOOLOR</h1>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+
+<a href="https://www.youtube.com/@Koolor_Community" target="_blank">
+
+Canal YouTube
+
+</a>
+
+<a href="https://www.roblox.com/es/communities/976109392/KOOLOR-COMMUNITY#!/about" target="_blank">
+
+Comunidad Roblox
+
+</a>
+
+<a href="https://discord.gg/ZQXakT8jvU" target="_blank">
+
+Discord
+
+</a>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero" id="inicio">
+
+<div class="heroContent">
+
+<h2>Koolor Community</h2>
+
+<p>
+
+Comunidad enfocada en eventos Roblox,
+dinámicas organizadas y experiencias reales
+para jugadores activos.
+
+</p>
+
+<a href="https://discord.gg/ZQXakT8jvU" target="_blank">
+
+<button class="join">
+
+Unirse al Discord
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+
+
+<section class="aboutKoolor">
+
+<h2>✨ ¿Quiénes somos? ✨</h2>
+
+<div class="aboutBox">
+
+<p>
+
+<strong>Koolor Community</strong> es un proyecto enfocado en crear una comunidad dentro de Roblox donde la diversión 🎮 no sea solo caos, sino experiencias organizadas, entretenidas y con un toque <span class="premium">premium 💎</span>.
+
+</p>
+
+<p>
+
+Dentro de la comunidad realizamos <strong>eventos</strong> 🎉 donde los miembros pueden participar, competir y obtener recompensas como <strong>Robux 💰</strong>.
+
+Todo esto crea una experiencia activa y emocionante.
+
+<span class="dev">(Proyecto en desarrollo)</span>
+
+</p>
+
+
+<h3>Lo que ofrecemos</h3>
+
+
+<div class="aboutGrid">
+
+<div class="aboutItem">
+
+<h4>Eventos semanales 👀</h4>
+
+<p>
+
+Actividades organizadas constantemente
+para mantener la comunidad activa.
+
+</p>
+
+</div>
+
+
+<div class="aboutItem">
+
+<h4>Pagos confiables 💸</h4>
+
+<p>
+
+Premios entregados en Robux
+de forma segura.
+
+</p>
+
+</div>
+
+
+<div class="aboutItem">
+
+<h4>Comunidad activa 🔒</h4>
+
+<p>
+
+Discord activo todos los días
+con staff responsable.
+
+</p>
+
+</div>
+
+</div>
+
+
+<a href="https://discord.gg/ZQXakT8jvU" target="_blank">
+
+<button class="bigJoin">
+
+Entrar a Koolor Community
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+
+
+<section class="features">
+
+<h2>Nuestra comunidad</h2>
+
+<div class="featureGrid">
+
+<div class="feature">
+
+<h3>Eventos Roblox 🎮</h3>
+
+<p>
+
+Eventos organizados dentro de Roblox
+con dinámicas reales y premios.
+
+</p>
+
+</div>
+
+
+<div class="feature">
+
+<h3>Discord activo 💬</h3>
+
+<p>
+
+Comunidad participando diariamente
+con chats organizados.
+
+</p>
+
+</div>
+
+
+<div class="feature">
+
+<h3>YouTube 📺</h3>
+
+<p>
+
+Más de 800 suscriptores
+y creciendo.
+
+</p>
+
+<a href="https://www.youtube.com/@Koolor_Community" target="_blank">
+
+<button class="miniButton">
+
+Ver canal
+
+</button>
+
+</a>
+
+</div>
+
+
+<div class="feature">
+
+<h3>Grupo Roblox 🔥</h3>
+
+<p>
+
+Grupo oficial Koolor Community
+dentro de Roblox.
+
+</p>
+
+<a href="https://www.roblox.com/es/communities/976109392/KOOLOR-COMMUNITY#!/about" target="_blank">
+
+<button class="miniButton">
+
+Ver grupo
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="stats">
+
+<div class="stat">
+
+<h3>800+</h3>
+
+<p>Subs YouTube</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>Eventos</h3>
+
+<p>Cada semana</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>24/7</h3>
+
+<p>Discord activo</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>Robux</h3>
+
+<p>En premios</p>
+
+</div>
+
+</section>
+
+
+
+<section class="cta">
+
+<h2>
+
+Únete hoy
+
+</h2>
+
+<p>
+
+Participa en los eventos y forma parte de Koolor.
+
+</p>
+
+<a href="https://discord.gg/ZQXakT8jvU" target="_blank">
+
+<button class="ctaButton">
+
+Entrar al servidor
+
+</button>
+
+</a>
+
+</section>
+
+
+
+<footer>
+
+<p>
+
+© 2026 Koolor Community
+
+</p>
+
+</footer>
+
+
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
